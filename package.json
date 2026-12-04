@@ -1,6 +1,6 @@
 {
   "name": "@whatsva/baileys-interactive-message",
-  "version": "4.2.12",
+  "version": "4.2.15",
   "publishConfig": {
     "access": "public"
   },
